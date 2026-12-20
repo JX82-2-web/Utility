@@ -22,6 +22,6 @@
 ![immagine 6](https://github.com/JX82-web/Utility-sh/blob/main/usage/file6.png)
 </details>
 
-[Subscribe to my channel and ⭐ star ](https://www.github.com/JX82-web)
+[Subscribe to my channel and ⭐ star](https://github.com/JX82-2-web/Utility)
 
-[Youtube CHannel ](https://www.youtube.com/@jx82)
+[Youtube CHannel](https://www.youtube.com/@jx82)
